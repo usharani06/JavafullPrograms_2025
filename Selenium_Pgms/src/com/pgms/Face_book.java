@@ -14,7 +14,7 @@ public class Face_book {
 	public static WebDriver driver;
 	public static void main(String[] args) throws InterruptedException {
 		// TODO Auto-generated method stub
-		System.setProperty("webdriver.chrome.driver", "C:\\Users\\durga\\eclipse-workspace\\Selenium_Pgms\\Driver\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", "F:\\Selenium Notes\\chromedriver-win64\\chromedriver.exe");
 		driver=new ChromeDriver();
 		driver.navigate().to("https://www.facebook.com/");
 		driver.manage().window().maximize();

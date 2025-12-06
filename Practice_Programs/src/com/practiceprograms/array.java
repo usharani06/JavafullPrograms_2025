@@ -1,5 +1,7 @@
 package com.practiceprograms;
 
+import com.practicedemoprograms.String;
+
 public class array {
 
 	public static void main(String[] args) {

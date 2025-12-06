@@ -20,12 +20,6 @@ public class Myntra_screenshot {
 			System.setProperty("webdriver.chrome.driver", "C:\\Users\\durga\\eclipse-workspace\\Selenium_Pgms\\Driver\\chromedriver.exe");
 		driver=new ChromeDriver();
 		driver.navigate().to("https://www.myntra.com/");
-		List<WebElement> heading = driver.findElements(By.xpath("//*[@class=\"desktop-navContent\"]"));
-		for (WebElement headers : heading)
-		{
-			System.out.println(headers.getText());
-		}
-		
 		File f=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
 		FileUtils.copyFile(f,new File("F:\\Usha doc\\g.jpeg"));
 		

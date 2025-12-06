@@ -20,6 +20,5 @@ public class Mouse_hover {
 		action.moveToElement(signin).build().perform();
 		JavascriptExecutor js = (JavascriptExecutor) driver;
 		js.executeScript("window.scrollBy(0,500)", "");
-		
 		}
 }

@@ -1,9 +1,13 @@
 package com.pgms;
 
+import java.io.File;
+import java.io.IOException;
 import java.util.Set;
 
+import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.JavascriptExecutor;import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -16,7 +20,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class Full_project {
 	public static WebDriver driver;
 
-	public static void main(String[] args) throws InterruptedException {
+	public static void main(String[] args) throws InterruptedException, IOException {
 		// TODO Auto-generated method stub
 		System.setProperty("webdriver.chrome.driver", "C:\\Users\\durga\\eclipse-workspace\\Selenium_Pgms\\Driver\\chromedriver.exe");
 		driver = new ChromeDriver();
@@ -59,6 +63,11 @@ public class Full_project {
 		System.out.println("into frame");
 		Thread.sleep(2000);
 		driver.findElement(By.xpath("//span[text()='Proceed']//ancestor::button[@class=\"css-1h4559r e8tshxd0\"]")).click();
+		// screen shot
+		
+		File f= ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+		FileUtils.copyFile(f,new File("F:\\Usha doc\\j.jpeg"));
+		
 		
 	}
 

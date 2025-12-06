@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="13" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-01-10T15:38:46 IST" name="Default suite" finished-at="2024-01-10T15:38:48 IST" duration-ms="1625">
+    <groups>
+    </groups>
+    <test started-at="2024-01-10T15:38:46 IST" name="Default test" finished-at="2024-01-10T15:38:48 IST" duration-ms="1625">
+      <class name="com.TestNGpgms.Try_all">
+        <test-method is-config="true" signature="driver_declaration()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:46 IST" name="driver_declaration" finished-at="2024-01-10T15:38:47 IST" duration-ms="1522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driver_declaration -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+        <test-method signature="invo()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="invo" finished-at="2024-01-10T15:38:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invo -->
+        <test-method signature="priority2()[pri:2, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="priority2" finished-at="2024-01-10T15:38:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- priority2 -->
+        <test-method is-config="true" signature="url_Launch()[pri:0, instance:com.TestNGpgms.Try_all@3b6ddd1d]" started-at="2024-01-10T15:38:48 IST" name="url_Launch" finished-at="2024-01-10T15:38:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_Launch -->
+      </class> <!-- com.TestNGpgms.Try_all -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
